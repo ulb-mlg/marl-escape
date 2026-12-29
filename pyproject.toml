@@ -1,0 +1,16 @@
+[project]
+name = "marl-escape"
+version = "0.1.0"
+description = "Cooperative doors and hold buttons for MARLEnv"
+requires-python = ">=3.10"
+dependencies = ["marlcoop>=0.1.0", "multi-agent-rlenv>=4.3.0", "numpy>=2", "opencv-python>=4.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv.sources]
+marlcoop = { path = "../marlcoop", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff"]
