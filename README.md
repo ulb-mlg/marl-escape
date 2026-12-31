@@ -1,13 +1,21 @@
 # marl-escape
 
-A discrete MARLEnv for one to nine agents. Install with `pip install marl-escape` or run `uv sync` from this checkout. Both install [marlcoop](https://pypi.org/project/marlcoop/) automatically.
+A discrete MARLEnv for one to nine agents. A door stays open only while someone holds a button. Every agent must reach the exit.
+
+![Seven-step Escape replay. A holds the first button for B, then B holds the far button for A. Both agents exit.](https://raw.githubusercontent.com/ulb-mlg/marl-escape/v0.1.1/assets/two-rooms.gif)
+
+In this two-room puzzle, A helps B cross on step 1. B returns the favour on step 4, and both agents escape by step 7.
+
+## Getting started
+
+Install with `pip install marl-escape` or run `uv sync` from this checkout. Both install [marlcoop](https://pypi.org/project/marlcoop/) automatically.
 
 ```python
 import marlcoop as coop
 from marl_escape import two_rooms
 
 env = two_rooms()
-cert = coop.certify(env, coop.inter(2), horizon=9)
+cert = coop.certify(env, coop.inter(2), horizon=7)
 assert cert.requires
 graph = env.analyse(cert.witness)
 assert graph.satisfies(coop.seq(2))
