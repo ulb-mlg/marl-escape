@@ -1,6 +1,6 @@
 # marl-escape
 
-A discrete MARLEnv for one to nine agents. Put this checkout beside [marlcoop](https://github.com/ULB-MLG/marlcoop) and run `uv sync`. The following example runs with `uv run python`.
+A discrete MARLEnv for one to nine agents. Install with `pip install marl-escape` or run `uv sync` from this checkout. Both install [marlcoop](https://pypi.org/project/marlcoop/) automatically.
 
 ```python
 import marlcoop as coop

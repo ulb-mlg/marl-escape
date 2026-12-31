@@ -89,7 +89,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "marlcoop", editable = "../marlcoop" },
+    { name = "marlcoop", specifier = ">=0.1.3,<0.2" },
     { name = "multi-agent-rlenv", specifier = ">=4.3.0" },
     { name = "numpy", specifier = ">=2" },
     { name = "opencv-python", specifier = ">=4.0" },
@@ -103,15 +103,46 @@ dev = [
 
 [[package]]
 name = "marlcoop"
-source = { editable = "../marlcoop" }
-
-[package.metadata]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "maturin", specifier = ">=1.7,<2" },
-    { name = "pytest", specifier = ">=8" },
-    { name = "ruff" },
+version = "0.1.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/f4/f0/408f96e93ea9d1e328510879b6fd90f792ead981560e5f034a625107f107/marlcoop-0.1.3.tar.gz", hash = "sha256:4f0e29e562416958c81e2b918c7bf3ad25e44c5f8b59ba4277c7ffbf724efde4", size = 50100, upload-time = "2026-12-29T16:35:20.569Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/90/18/c765742b0aed16556ff2778b05417da9542b47c0ef9c5724fcb4350d29c1/marlcoop-0.1.3-cp310-cp310-macosx_10_12_x86_64.whl", hash = "sha256:9f2a64b359512083aa6f99f2931d8b0775e20d9d7e33f92360a68752e52fce02", size = 588538, upload-time = "2026-12-29T16:34:34.145Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/12/d9054c57982d31cc0ccca29e2a2e33f78e02834338635930a28750d52087/marlcoop-0.1.3-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:3eb4751a21ace14937ab5eda0c85d3ceb90a37cd6f6aa94f513af4a090013b3f", size = 552509, upload-time = "2026-12-29T16:34:35.292Z" },
+    { url = "https://files.pythonhosted.org/packages/0d/d7/9337cb3c2090f4b45bacf18a074eec705b2de95d4b9c070d4913d848a4a7/marlcoop-0.1.3-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:08d2f36a7ccc51dea4195112f543845b24d825ebdf494de55cb66fab7efd0e07", size = 595991, upload-time = "2026-12-29T16:34:36.737Z" },
+    { url = "https://files.pythonhosted.org/packages/f1/a9/aa42bfd0687bbd0f5b335f5f2bd87ce698633ac0ec7ad019049cb4af8759/marlcoop-0.1.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:b6e64d68b71730146c6d37304c3c22789d6712d1cac550083106fd4eeffc52e0", size = 611630, upload-time = "2026-12-29T16:34:37.957Z" },
+    { url = "https://files.pythonhosted.org/packages/24/ee/5d47619d55a1fa08830daaf12005d9f1b2b7e578190a5942a55351759179/marlcoop-0.1.3-cp310-cp310-win_amd64.whl", hash = "sha256:056a4ec33e8432a1bf4d433ccefaac88760e1ea48dcfb0de7f5f314ee89e091f", size = 416300, upload-time = "2026-12-29T16:34:39.265Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/3b/c6247e5229eca5cfe2e9ff9ade13844d03a39fcdf3a91f2ab1243a8a9508/marlcoop-0.1.3-cp310-cp310-win_arm64.whl", hash = "sha256:65a9edb7c56de78a50848a8a195ba2266edeb38ee19874a907fd979339bd58d7", size = 390024, upload-time = "2026-12-29T16:34:40.527Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/23/4a0ff418ce8043ddac05d7c058339d2a60cabf52687c0e9dc5258a6037dd/marlcoop-0.1.3-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:a8542fee384324ca46eb00182d6ff639f7d1c55457dfeb38fe36f53a525da1da", size = 588250, upload-time = "2026-12-29T16:34:42.024Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/25/f5cd2ef94ad068a3b6b937a05030a0d188d9a2080cbb0119f256a79ae27b/marlcoop-0.1.3-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:79b119e5487939e81d110a5dcab5bb4c2683f5006dae42dde72fa670ad96e78b", size = 552185, upload-time = "2026-12-29T16:34:43.192Z" },
+    { url = "https://files.pythonhosted.org/packages/61/a0/b5526c9a2d69d71fe11f5a45dcad3c37bce90626bf196ca53535100246d7/marlcoop-0.1.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:cd7b79dd654d07f963afa2a9b2d3e1b1e8f34452a98d572b25fd62d0476cdab1", size = 596416, upload-time = "2026-12-29T16:34:44.701Z" },
+    { url = "https://files.pythonhosted.org/packages/ce/74/248a02d4ef5ced06844acd121fa707699f4843192c522e92ae5dcaf37853/marlcoop-0.1.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:dfbfe1f1de54863b110e64ac2d73194a51d3aeec7c3e7cb22fa4133c7b5fe3f4", size = 611320, upload-time = "2026-12-29T16:34:46.109Z" },
+    { url = "https://files.pythonhosted.org/packages/47/ca/67bff8e4e25ae699225f2197b559acff26b3d54d6e114464c17958ccd367/marlcoop-0.1.3-cp311-cp311-win_amd64.whl", hash = "sha256:2bfa6f93548fd50168958cafb31eb0d85f86a1311128ead77a8c6e9bdeef4f17", size = 416270, upload-time = "2026-12-29T16:34:47.379Z" },
+    { url = "https://files.pythonhosted.org/packages/21/4a/99e9e426700d49358972cd3faee57f51851516826093ca53097858cf9017/marlcoop-0.1.3-cp311-cp311-win_arm64.whl", hash = "sha256:2121eabb64ce4f789136a4d09781cd341e308e34cfab8bcc472d9b5650a17d0f", size = 389957, upload-time = "2026-12-29T16:34:48.696Z" },
+    { url = "https://files.pythonhosted.org/packages/87/f0/e8b2528de50bba54a20cc5754c5aca0e79a3572b1769ae754e60e961a709/marlcoop-0.1.3-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:17bfaa4798695dc892087275a95b2abb69b13b281238d20b6857938a6bf051fc", size = 586832, upload-time = "2026-12-29T16:34:50.014Z" },
+    { url = "https://files.pythonhosted.org/packages/09/f6/387e77db23b7b55deb21964f0757cf453aecd791eb742e5911ad4e7c5197/marlcoop-0.1.3-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:e99c6e916d6b0b224275f32714bd6ec824041e25fb53e4edd38f9a286130bbb1", size = 551538, upload-time = "2026-12-29T16:34:51.16Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/cb/6ea7688745fb2c4a86483069bab09972b954443cfd9569bf963504cb5019/marlcoop-0.1.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:3634bb98ca6cf891ec018e443779bcc3d6ceafd1687086102a9f7d971694a298", size = 595402, upload-time = "2026-12-29T16:34:52.33Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/38/b5deff267f7e572d020cc8d4c4cf533ab061789ee7b6799881c1851c9b1a/marlcoop-0.1.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:a3b90ccb755ed7735dd1aa21cfe0a027b4e34371bc0de035221072f26970f7b7", size = 609191, upload-time = "2026-12-29T16:34:53.549Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/42/a3123584ac5546f5ad03d214c1f63653503165112211ea51e6a6e2170c75/marlcoop-0.1.3-cp312-cp312-win_amd64.whl", hash = "sha256:8a494d6ff402f37b1cdf3dfcb1fe712c9440cdf703e85b1b7175f60fc1c3cb11", size = 414453, upload-time = "2026-12-29T16:34:54.918Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/b8/463ad244cc7f74cedc5b3e632fee65c13f4a07078100a08140a860653fa8/marlcoop-0.1.3-cp312-cp312-win_arm64.whl", hash = "sha256:dc9d596eb727ace392a98b78d7a8fde1abfaadb9a5c8ff16c645e09816349a9d", size = 388574, upload-time = "2026-12-29T16:34:56.441Z" },
+    { url = "https://files.pythonhosted.org/packages/f8/12/02ac8467a3c8b7fe6b1cae204e036221dd905ae7c3b5e6bd73311855e477/marlcoop-0.1.3-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:9ca86a89644fd241abedca79dc8400f0f1d7f34923cf11534c9288f3edd2bd95", size = 587068, upload-time = "2026-12-29T16:34:57.735Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/10/37cb121b4de93cf5da10f42e4906bdb0cebaf7bcb5c6160c69a994655ea2/marlcoop-0.1.3-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:618afd3b7e8abb3b569a4949da085ee08b5570f183c307fca10f6502f577d68b", size = 551557, upload-time = "2026-12-29T16:34:59.001Z" },
+    { url = "https://files.pythonhosted.org/packages/c4/4d/83701e76d265910c14848bdf7dbc4a7091412ece2b31bfc2e19bdcc0df8e/marlcoop-0.1.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:4dd3a1a460d8df3e6ab3554fa0ba20b9edc8d8657a93ba8cb17a6dbcd31450e5", size = 594685, upload-time = "2026-12-29T16:35:00.222Z" },
+    { url = "https://files.pythonhosted.org/packages/59/5d/8f8cfefbb718d5cf4cbd4e9f1fcb9d0a3d5012c330ba0722016f3a4bd4ce/marlcoop-0.1.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2bf2d135c42861b6667b08d06cab56996e7f30ee8475bf2a438b71f94bf46407", size = 608284, upload-time = "2026-12-29T16:35:01.439Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/ea/ace6dd7a369d53168effd9d68e120cf0be8f02e7a8fa882c8c9ebae9e0fa/marlcoop-0.1.3-cp313-cp313-win_amd64.whl", hash = "sha256:22670a0a314ebff17590419440a7f1abd76a0dc9534d5db7af45dd6eca113a8d", size = 414237, upload-time = "2026-12-29T16:35:02.762Z" },
+    { url = "https://files.pythonhosted.org/packages/39/7c/15ff1ec0903063dd2adf275bc3b69a09af5c7280fb8f6b603a886050ad73/marlcoop-0.1.3-cp313-cp313-win_arm64.whl", hash = "sha256:cb0a22c749cd4e86730ed0ce99bf25b0cd47bbe85626668e3a658a9b33f521a9", size = 388624, upload-time = "2026-12-29T16:35:03.991Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/16/8d65dc51955742763ca4382d04896f59f9cd0187fb3ad7fa43161b41547d/marlcoop-0.1.3-cp314-cp314-macosx_10_12_x86_64.whl", hash = "sha256:2b44d84559b6f4a9190d537826efba6d6884209ce4708134efaf5e83e9b250ce", size = 587245, upload-time = "2026-12-29T16:35:05.2Z" },
+    { url = "https://files.pythonhosted.org/packages/c7/3c/21ea34c993246a484476d7ed73b3c2c637380bc097381b93123953336b1c/marlcoop-0.1.3-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:4b5a8528d768ef1de76140f5a12ea75027399b897eb0be8a62ee80a625e336d9", size = 552000, upload-time = "2026-12-29T16:35:06.461Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/63/15a2c3338fd396da5e76e696a31f843384d0ccde59806f8331b170ba26a8/marlcoop-0.1.3-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:4719536265e44d83ae5b204463af3ff7088614917366a01126f338ebb9f5a3de", size = 595291, upload-time = "2026-12-29T16:35:07.741Z" },
+    { url = "https://files.pythonhosted.org/packages/77/47/6e41baca9e31c1c078b00d849de2f9772a792ce26b40740b02d83846a77c/marlcoop-0.1.3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:445cc770b95573845a18849cb9c8a792a52a6d1a293e8357b546834717d26be4", size = 608076, upload-time = "2026-12-29T16:35:09.545Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/b9/5794e308caeb5d0ca2ff8f4e854df5c990ec8092a92386348321ed4168aa/marlcoop-0.1.3-cp314-cp314-win_amd64.whl", hash = "sha256:ceff014144348ae41a18bc6ce041f7d12450dfa1f1aecdd734ffa95fd1e89de9", size = 414713, upload-time = "2026-12-29T16:35:10.854Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/b3/b98be00250688ae3e628c2371391f63e82b72c0034589a2cb4816d8b5a6a/marlcoop-0.1.3-cp314-cp314-win_arm64.whl", hash = "sha256:0c04e58f80998365236f751a38510838e2be6e311ce67f5cac19a5ea3a74db51", size = 388579, upload-time = "2026-12-29T16:35:12.084Z" },
+    { url = "https://files.pythonhosted.org/packages/80/d1/f65b14c728ce1a85a63559eb8d6f165468c34c61b4c24ce3577897c10e1f/marlcoop-0.1.3-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "sha256:2b78356d601ee029e6c4506e964d5971c14eb8c15cf8d87dd025849433166bce", size = 586932, upload-time = "2026-12-29T16:35:13.269Z" },
+    { url = "https://files.pythonhosted.org/packages/96/2c/cfbdd033bc4002b0867c824da81adbdd0032ccfbff48be6f4101bf6ec0ac/marlcoop-0.1.3-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:5444f837dda0e408ba09e3ba21da37d31fbfaa7f99011be0d69aa5ba4aaddbde", size = 550958, upload-time = "2026-12-29T16:35:14.749Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/e4/c7d73abac840c0e731a5115d5ee3a018be8f11f3ed99cf2402f9a5de3754/marlcoop-0.1.3-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:058b9ac005c37da888240c9f4048f46ee8f8015b05dbeccdaf57e40041a13166", size = 594290, upload-time = "2026-12-29T16:35:15.933Z" },
+    { url = "https://files.pythonhosted.org/packages/23/29/b084c5f7488b4e77da6fa62ced92ea7feae66b2a5f4646987226760b7ab7/marlcoop-0.1.3-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:020eda91c36ea0f83203c077f6f48a7dc8bd1f6be5bf78facaf4f5af701fa384", size = 609124, upload-time = "2026-12-29T16:35:17.095Z" },
+    { url = "https://files.pythonhosted.org/packages/05/43/c5f698edf961cadce8e623fb10a1058dbbdf439d645f8479e6a885fcf8a7/marlcoop-0.1.3-cp314-cp314t-win_amd64.whl", hash = "sha256:d1e09913cc994129902a73e429c9e8a3f678c17091974e3b830cc6cfae182b0f", size = 414135, upload-time = "2026-12-29T16:35:18.154Z" },
+    { url = "https://files.pythonhosted.org/packages/70/d7/f036b3418c875e1295f8b0d5f2d3507ee1dc8da5f7af80da2502be973aa3/marlcoop-0.1.3-cp314-cp314t-win_arm64.whl", hash = "sha256:607f3a30df504da8fc16d2d5aab7dd00b5fbc215b4a1f4b2f557c943b2354ab0", size = 388261, upload-time = "2026-12-29T16:35:19.395Z" },
 ]
 
 [[package]]
