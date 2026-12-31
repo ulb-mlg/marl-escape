@@ -64,3 +64,42 @@ Exiting removes an agent, so several agents can exit together. Exited agents tak
 Use `EscapeSampler` with `coop.generate` to vary starts, door position, buttons and exit. It proposes two-room boards. Certification decides which proposals to keep. Run `timeout 60 uv run pytest -q` for replay and exhaustive conformance tests.
 
 [Multi-Agent Reinforcement Learning at the ULB Machine Learning Group](https://github.com/ULB-MLG/marl)
+
+## Generating three-room puzzles
+
+Version 0.2.0 adds `MultiRoomSampler` for studies of three-agent cooperation.
+Each agent starts in a separate room with its own exit. Four doors have one
+button each, always in another room. An agent can help a teammate through a
+bottleneck or open a shortcut that saves a detour. The team still earns a
+single reward when everyone has escaped.
+
+```python
+import marlcoop as coop
+from marl_escape import MultiRoomSampler
+
+games = coop.generate(
+    MultiRoomSampler(),
+    coop.canonical(coop.seq(2)),
+    horizon=12,
+    size=4,
+    seed=41,
+    key=lambda game: (game.rows, game.doors),
+)
+```
+
+The sampler draws one bottleneck with probability 0.2 and two otherwise.
+Each bottleneck connects a randomly chosen pair of distinct rooms through
+its button and door. With two bottlenecks, each room that controls a
+bottleneck without containing one gets a shortcut operated by a beneficiary.
+This allows help to be reciprocated in some solutions. Additional shortcuts
+bring the total to four. The sampler varies approach directions, walls,
+starts, exits, switch positions, agent IDs and door order. Every proposal
+has an 8 by 5 board and 13 observation channels per agent.
+
+Use the same horizon for certification and evaluation. A proposed board may
+be unsolvable or require several profiles. At 12 steps, the sampler supports
+canonical asymmetric, divergent-2, convergent-2, sequential-2 and
+interdependent-2 puzzles. The canonical filter checks all successful plans
+through the horizon. For example, a sequential-2 board must require a chain
+of help and allow a solution without reciprocal help. Keep the rows and
+ordered doors together when saving boards for replay.
